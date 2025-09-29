@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                        // Версия JS, в которую компилируется TS
+    "module": "ESNext",                      // Используем ES модули
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "allowJs": true,                         // Можно использовать JS файлы
+    "skipLibCheck": true,
+    "esModuleInterop": true,                 // Для корректного импорта CommonJS
+    "allowSyntheticDefaultImports": true,
+    "strict": true,                          // Включает строгую проверку типов
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "node",              // Как искать модули (нужно для './App')
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,                          // Не компилируем в JS, если используем Vite/React Scripts
+    "jsx": "react-jsx",                      // JSX для React 17+
+    "baseUrl": "src"                         // Базовая папка для абсолютных импортов
+  },
+  "include": ["src"],                        // Какие файлы TypeScript компилировать
+  "exclude": ["node_modules", "dist"]        // Что исключить
+}
